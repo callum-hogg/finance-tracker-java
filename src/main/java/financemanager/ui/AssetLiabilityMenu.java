@@ -97,7 +97,7 @@ public class AssetLiabilityMenu extends Menu {
         System.out.print("Enter number of months left: ");
         int monthsLeft = getIntInput();
 
-        assetLiabilityManager.addLiability(new Liability(type, description, initialValue, remainingValue, interestRate, monthlyPayments, monthsLeft));
+        assetLiabilityManager.addLiability(new Liability(type, description, initialValue, remainingValue, interestRate, monthlyPayments));
     }
 
     public AssetType getAssetType() {

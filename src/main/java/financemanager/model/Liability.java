@@ -11,9 +11,8 @@ public class Liability {
     private double remainingValue;
     private double interest;
     private double monthlyPayments;
-    private int monthsLeft;
 
-    public Liability(LiabilityType type, String description, double initialValue, double remainingValue, double interest, double monthlyPayments, int monthsLeft) {
+    public Liability(LiabilityType type, String description, double initialValue, double remainingValue, double interest, double monthlyPayments) {
         this.id = nextId++;
         this.type = type;
         this.description = description;
@@ -21,7 +20,6 @@ public class Liability {
         this.remainingValue = remainingValue;
         this.interest = interest;
         this.monthlyPayments = monthlyPayments;
-        this.monthsLeft = monthsLeft;
     }
 
     public int getId() {
@@ -50,14 +48,6 @@ public class Liability {
 
     public void setMonthlyPayments(double monthlyPayments) {
         this.monthlyPayments = monthlyPayments;
-    }
-
-    public int getMonthsLeft() {
-        return monthsLeft;
-    }
-
-    public void setMonthsLeft(int monthsLeft) {
-        this.monthsLeft = monthsLeft;
     }
 
     public LiabilityType getType() {

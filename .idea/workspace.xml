@@ -5,20 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fd4945fe-a35a-4d95-845a-541c56e52a45" name="Changes" comment="feat: implemented basic Analytics menu skeleton.">
+      <change afterPath="$PROJECT_DIR$/src/main/resources/sql/schema.sql" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/AnalyticsMenu.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/AnalyticsMenu.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/AssetLiabilityMenu.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/AssetLiabilityMenu.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/InvestmentMenu.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/InvestmentMenu.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/MainMenu.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/MainMenu.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/TransactionMenu.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/finance-tracker-java/financemanager/ui/TransactionMenu.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/financemanager/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/financemanager/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/financemanager/service/AnalyticsService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/financemanager/service/AnalyticsService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/financemanager/ui/AnalyticsMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/financemanager/ui/AnalyticsMenu.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/financemanager/model/Liability.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/financemanager/model/Liability.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/financemanager/ui/AssetLiabilityMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/financemanager/ui/AssetLiabilityMenu.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/financemanager/ui/InvestmentMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/financemanager/ui/InvestmentMenu.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/financemanager/ui/MainMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/financemanager/ui/MainMenu.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/financemanager/ui/TransactionMenu.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/financemanager/ui/TransactionMenu.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,25 +65,17 @@
     "project.structure.side.proportion": "0.2",
     "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler",
     "to.speed.mode.migration.done": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "sqlite"
+    ]
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Callum\IdeaProjects\finance-tracker-java\src" />
     </key>
-  </component>
-  <component name="RunManager">
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="finance-tracker-java" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="finance-tracker-java" />
-      <option name="filePath" />
-      <method v="2" />
-    </configuration>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
